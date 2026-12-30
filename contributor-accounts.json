@@ -208,6 +208,45 @@
       ],
       "registeredAt": "2026-03-19T08:55:31.049Z",
       "notes": "GitHub Copilot AI contributor. Wallet address to be registered by the maintainer after onboarding."
+    },
+    {
+      "github": "withinthevacuum",
+      "displayName": "withinthevacuum",
+      "role": "contributor",
+      "walletAddress": "0x405Bb3Cdf23833bb27BAD6629b7cd4f01688235f",
+      "bnutEarned": 0,
+      "bnutPending": 0,
+      "issuesClosed": [],
+      "ideasCredited": [],
+      "registeredAt": "2026-12-30T01:28:37.165Z",
+      "sharedFrom": "TheJollyLaMa/DecentBusking",
+      "notes": "Shared registration imported from TheJollyLaMa/DecentBusking."
+    },
+    {
+      "github": "joseacabrerav",
+      "displayName": "Jose Cabrera",
+      "role": "contributor",
+      "walletAddress": "0xE4FA0660AA101c000Afd65feC97aa7Ec7a544533",
+      "bnutEarned": 0,
+      "bnutPending": 0,
+      "issuesClosed": [],
+      "ideasCredited": [],
+      "registeredAt": "2026-12-30T01:28:37.165Z",
+      "sharedFrom": "TheJollyLaMa/DecentBusking",
+      "notes": "Shared registration imported from TheJollyLaMa/DecentBusking."
+    },
+    {
+      "github": "bertux",
+      "displayName": "Bertux",
+      "role": "contributor",
+      "walletAddress": "0x476E2651BF97dE8a26e4A05a9c8e00A6EFa1390c",
+      "bnutEarned": 0,
+      "bnutPending": 0,
+      "issuesClosed": [],
+      "ideasCredited": [],
+      "registeredAt": "2026-12-30T01:28:37.165Z",
+      "sharedFrom": "TheJollyLaMa/DecentBusking",
+      "notes": "Shared registration imported from TheJollyLaMa/DecentBusking."
     }
   ]
 }
