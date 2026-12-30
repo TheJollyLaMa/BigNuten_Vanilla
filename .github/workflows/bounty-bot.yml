@@ -39,6 +39,11 @@ jobs:
           git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
           git fetch --depth=1 origin main
           git checkout -B main FETCH_HEAD
+      - name: Import shared contributor registrations
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/syncSharedContributors.js
       - name: Queue merged PR payouts
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
