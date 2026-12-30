@@ -192,6 +192,8 @@ Before any $BNUT payout can be processed, the contributor must be registered in 
 5. Contributor is assigned to the bounty issue — work can begin.
 
 > ⚠️ Only the maintainer can add entries to `contributor-accounts.json`. Contributors must not open PRs to self-register.
+>
+> 🔗 A contributor the maintainer registered in any other Decent payroll repo is imported here automatically by **Sync Shared Contributors** (before each bounty run and every six hours). See [DecentBusking payroll docs](https://github.com/TheJollyLaMa/DecentBusking/blob/main/docs/PAYROLL.md#merge-and-recovery).
 
 ---
 
